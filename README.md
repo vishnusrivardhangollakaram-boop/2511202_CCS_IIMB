@@ -16,6 +16,12 @@ Evidence AI turns a claim and a collection of sources into an inspectable invest
 
 The principal contribution is **Step 9, Evidence Sufficiency**, connected to **Step 13, Human Review**, with historical retrieval support for **Step 5**. The interface carries forward Student360's visible handoffs and evidence-first reports, and TaleTwinkle's coherent visual design, modular functions, and documented behaviour.
 
+## Team contribution
+
+The [team implementation in PR #16](https://github.com/vasisht2004/misinformation_agenticai/pull/16) covers steps 8, 9, 10, 13, 14 and 15 in the shared detector. Reviewers can inspect cited evidence, see why the gate stopped, record a decision and export a report.
+
+The [workflow guide](https://github.com/vasisht2004/misinformation_agenticai/blob/feat/evidence-review-workflow/docs/REVIEW_WORKFLOW.md) maps each step to its implementation. The [validation record](https://github.com/vasisht2004/misinformation_agenticai/blob/feat/evidence-review-workflow/docs/VALIDATION_REVIEW_WORKFLOW.md) records test coverage and deployment prerequisites. The Streamlit link above opens this repository's standalone CCS demonstration.
+
 ## What you can do
 
 - Investigate a claim in a responsive navy-and-teal workspace.
